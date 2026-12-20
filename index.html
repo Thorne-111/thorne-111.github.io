@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>小满 · 每日习惯打卡</title>
+    <meta http-equiv="refresh" content="0; url=./xiaoman-habit-tracker/" />
+    <style>
+      html, body { margin: 0; height: 100%; }
+      body {
+        display: flex; align-items: center; justify-content: center;
+        background: #E8EDC2; color: #3F4A2E;
+        font: 16px/1.7 -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+      }
+      a { color: #3F4A2E; }
+    </style>
+  </head>
+  <body>
+    <p>正在前往「小满 · 每日习惯打卡」…<br /><a href="./xiaoman-habit-tracker/">如果没有自动跳转，点这里</a></p>
+    <script>
+      location.replace("./xiaoman-habit-tracker/" + location.search + location.hash);
+    </script>
+  </body>
+</html>
